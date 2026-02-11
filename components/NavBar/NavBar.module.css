@@ -1,0 +1,39 @@
+.navBar {
+  background-color: #205691;
+  height: 15vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.navBar ul {
+  width: 70%;
+  display: flex;
+  justify-content: space-evenly;
+}
+.navBar a {
+  color: #ffffff;
+  font-size: 1.75rem;
+}
+.navBar .imgPerfil {
+  height: 11vh;
+  width: 5.5vw;
+  border-radius: 100%;
+  border: solid #00aaff 3px;
+}
+
+@media (min-width: 201px) and (max-width: 500px) {
+  .navBar {
+    height: 10vh;
+  }
+  .navBar a {
+    font-size: 0.85rem;
+  }
+  .navBar .logo {
+    width: 10vw;
+    border: solid red;
+  }
+  .navBar .imgPerfil {
+    height: 6vh;
+    width: 10vw;
+  }
+}/*# sourceMappingURL=NavBar.module.css.map */
